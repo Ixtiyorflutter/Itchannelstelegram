@@ -43,6 +43,10 @@ https://t.me/htmlcssjavas - web
 
 https://t.me/hr_itwork - jobs
 
+https://t.me/coffeecode - Coffee&Code, анонсы встреч разработчиков и других IT-специалистов по городам
+
+https://t.me/ChatCoffeeCode - общий чат Coffee&Code для знакомства и обмена опытом
+
 
 https://t.me/linux_kal - kali linux
 
